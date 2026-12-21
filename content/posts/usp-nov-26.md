@@ -1,7 +1,7 @@
 ---
 title: "Fala | Presença na ausência: a importância e o desafio de Milena Jesenská numa tradução das Cartas a Milena, de Kafka"
 date: 2026-11-20
-draft: true
+draft: false
 markup: pandoc
 tags: ["kafka", "acadêmico"]
 ---
