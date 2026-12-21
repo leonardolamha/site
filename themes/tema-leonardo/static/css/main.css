@@ -22,7 +22,7 @@ body {
 
 @font-face {
     font-family: 'Gibson Book';
-    src: url('/fonts/gibson_book.otf') format('opentype');
+    src: url('/fonts/Gibson_Book.otf') format('opentype');
     font-display: block;
     size-adjust: 106%; /* ajuste entre 100% e 110% até igualar ao tamanho que você espera */
 }
