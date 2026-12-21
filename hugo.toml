@@ -17,6 +17,12 @@ theme = 'tema-leonardo'
 [[menus.main]]
     name = "Sobre"
     url = "/sobre/"
+    weight = 10
+
+[[menus.main]]
+  name = "obras"
+  url = "/obras/"
+  weight = 20
 
 [markup.goldmark.renderHooks.image]
   useEmbedded = 'always'
@@ -28,3 +34,6 @@ theme = 'tema-leonardo'
   [[module.mounts]]
     source = 'static'
     target = 'assets'
+
+[taxonomies]
+  tag = 'tags'

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>a internet é eu e você</title>
-		<link>https://leonardolamha.org/</link>
+		<link>http://localhost:1313/</link>
 		<description>Recent content on a internet é eu e você</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,29 +10,64 @@
 		
 		
 		
-			<lastBuildDate>Fri, 26 Jun 2026 18:39:26 -0300</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://leonardolamha.org/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Um Ungeziefer e suas perninhas: Kafka em japonês (tradução de Yoko Tawada)</title>
-				<link>https://leonardolamha.org/posts/tawada/</link>
-				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
-				<guid>https://leonardolamha.org/posts/tawada/</guid>
-				<description>&lt;p&gt;Traduzi &lt;a href=&#34;https://www.toledo-programm.de/talks/7248/ein-ungeziefer-mit-duennen-beinchen-kafka-auf-japanisch&#34;&gt;esta fala de Yoko Tawada&lt;/a&gt;, escritora e tradutora japonesa, radicada na Alemanha. Tawada, que também traduziu &lt;em&gt;A metamorfose&lt;/em&gt; para o japonês, conta em alemão por que (não) traduzir o &lt;em&gt;inseto&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;https://leonardolamha.org/images/_tawadakafka.jpg&#34; alt=&#34;Tawada&#34; style=&#34;display:block; margin:0 auto;&#34; width=&#34;200&#34;&gt;&lt;hr&gt;&#xA;&lt;p&gt;Como um bicho, há uma palavra no meio do caminho, não consigo prosseguir: “Ungeziefer”. Talvez seja um “coletivo”, para quem o destino individual das baratas ou dos ratos não conta. Em Kafka, porém, trata-se de um único Ungeziefer, desprovido de congeneridade.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>&#34;Atrações de Viena&#34;: no rastro de Kafka e Milena em Viena #1 -- um fotolog</title>
-				<link>https://leonardolamha.org/posts/em-viena/</link>
-				<pubDate>Thu, 25 Dec 2025 18:39:26 -0300</pubDate>
-				<guid>https://leonardolamha.org/posts/em-viena/</guid>
-				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Nada melhor me ocorre: vou te esperar na quarta na frente do hotel a partir das 10h da manhã. Por favor Milena não me surpreenda se aproximando pelo lado ou por trás, também não o farei. Hoje devo ver as &lt;em&gt;atrações&lt;/em&gt; de Viena: Lerchenfelderstraße, os correios, o &lt;em&gt;Gürtel&lt;/em&gt; da Südbanhof até a R. Lerch., a vendedora de carvão, essas coisas, o máximo possível sem ser visto. &lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Há semanas Milena Jesenská implorava a Kafka, que estava no fim de sua estadia de cura num sanatório em Merano e se preparava para voltar a Praga, que tomasse o trem por Viena e a visitasse. Seria o primeiro encontro após dois meses de intensa correspondência. Como prova esse cartão postal, de 29 de junho de 1924, escrito de Viena, Kafka finalmente cedeu.&lt;/p&gt;</description>
+				<title>Obras</title>
+				<link>http://localhost:1313/obras/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/obras/</guid>
+				<description>&lt;p&gt;Bem&amp;hellip;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>sobre mim e este site</title>
-				<link>https://leonardolamha.org/sobre/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://leonardolamha.org/sobre/</guid>
-				<description>&lt;img src=&#34;https://leonardolamha.org/images/_shinji.png&#34; alt=&#34;a internet é eu e você&#34;&gt;&lt;p&gt;Oi, me chamo Leonardo Petersen Lamha e nasci em 1988, em Macaé, interior do Rio de Janeiro. Sou doutor em Literatura Comparada pela Universidade Federal Fluminense, e &lt;a href=&#34;sobre#artigos-e-resenhas&#34;&gt;pesquisador&lt;/a&gt; nas áreas de teoria literária, literatura alemã, estudos de tradução e teoria da mídia. Estive numa estadia de pesquisa na Universidade de Viena (2023-24) e na &lt;a href=&#34;https://www.temporal-communities.de/fellows/lamha/index.html&#34;&gt;Universidade Livre de Berlim (2024)&lt;/a&gt;. Você pode ver algumas fotos aqui. E meu &lt;a href=&#34;http://lattes.cnpq.br/7091135650447842&#34;&gt;currículo Lattes aqui&lt;/a&gt;.&lt;/p&gt;</description>
+				<link>http://localhost:1313/sobre/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/sobre/</guid>
+				<description>&lt;p&gt;Oi,&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/_shinji.png&#34; alt=&#34;a internet é eu e você&#34;&gt;&lt;p&gt;Me chamo Leonardo Petersen Lamha e nasci em 1988, em Macaé, interior do Rio de Janeiro. Sou doutor em Literatura Comparada pela Universidade Federal Fluminense, e pesquisador nas áreas de teoria literária, literatura alemã, estudos de tradução e teoria da mídia. Estive numa estadia de pesquisa na Universidade de Viena (2023-24) e na &lt;a href=&#34;https://www.temporal-communities.de/fellows/lamha/index.html&#34;&gt;Universidade Livre de Berlim (2024)&lt;/a&gt;. Se quiser, eis meu &lt;a href=&#34;http://lattes.cnpq.br/7091135650447842&#34;&gt;currículo Lattes&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Reviso e traduzo (en-ptbr, ptbr-en, de-ptbr) textos literários, acadêmicos, documentos técnicos e outros. Gostaria de legendar mais. Fui roteirista e desenvolvedor de projetos audiovisuais de 2012 a 2021 e publiquei críticas e resenhas sobre literatura e outras mídias. Você pode me chamar em &lt;a href=&#34;mailto:leonardolamha@gmail.com&#34;&gt;leonardolamha@gmail.com&lt;/a&gt; ou mandar uma DM no &lt;a href=&#34;http://twitter.com/lnrdlmh&#34;&gt;twitter&lt;/a&gt;, &lt;a href=&#34;https://www.instagram.com/leonardolamha/&#34;&gt;instagram&lt;/a&gt;, &lt;a href=&#34;https://bsky.app/profile/lamha.bsky.social&#34;&gt;bsky&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Jorges e Isabela. Meu livro</title>
+				<link>http://localhost:1313/posts/jorges/</link>
+				<pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/jorges/</guid>
+				<description>&lt;img src=&#34;http://localhost:1313/images/jorges.png&#34; alt=&#34;ele&#34;&gt;&lt;h2 id=&#34;faq&#34;&gt;FAQ&lt;/h2&gt;&#xA;&lt;h3 id=&#34;por-que-você-fez-isso&#34;&gt;Por que você fez isso?&lt;/h3&gt;&#xA;&lt;p&gt;Porque sim&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Post1</title>
+				<link>http://localhost:1313/posts/post1/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/posts/post1/</guid>
+				<description>&lt;h2 id=&#34;teste-2&#34;&gt;Teste 2&lt;/h2&gt;&#xA;&lt;p&gt;Era uma vez uma menina linda chamada Ana.&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&#xA;&lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;&#xA;&lt;hr&gt;&#xA;&lt;ol&gt;&#xA;&lt;li id=&#34;fn:1&#34;&gt;&#xA;&lt;p&gt;Quando encostava nela, ela virava uma gatinha&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Um Ungeziefer e suas perninhas: Kafka em japonês (tradução de Yoko Tawada)</title>
+				<link>http://localhost:1313/posts/tawada/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/posts/tawada/</guid>
+				<description>&lt;p&gt;Traduzi &lt;a href=&#34;https://www.toledo-programm.de/talks/7248/ein-ungeziefer-mit-duennen-beinchen-kafka-auf-japanisch&#34;&gt;esta fala de Yoko Tawada&lt;/a&gt;, escritora e tradutora japonesa, radicada na Alemanha. Tawada, que também traduziu &lt;em&gt;A metamorfose&lt;/em&gt; para o japonês, conta em alemão por que (não) traduzir o &lt;em&gt;inseto&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/_tawadakafka.jpg&#34; alt=&#34;Tawada&#34; style=&#34;display:block; margin:0 auto;&#34; width=&#34;200&#34;&gt;&lt;hr&gt;&#xA;&lt;p&gt;Como um bicho, há uma palavra no meio do caminho, não consigo prosseguir: “Ungeziefer”. Talvez seja um “coletivo”, para quem o destino individual das baratas ou dos ratos não conta. Em Kafka, porém, trata-se de um único Ungeziefer, desprovido de congeneridade.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>&#34;Atrações de Viena&#34;: no rastro de Kafka e Milena em Viena #1 -- um fotolog</title>
+				<link>http://localhost:1313/posts/em-viena/</link>
+				<pubDate>Thu, 25 Dec 2025 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/posts/em-viena/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Nada melhor me ocorre: vou te esperar na quarta na frente do hotel a partir das 10h da manhã. Por favor Milena não me surpreenda se aproximando pelo lado ou por trás, também não o farei. Hoje devo ver as &lt;em&gt;atrações&lt;/em&gt; de Viena: Lerchenfelderstraße, os correios, o &lt;em&gt;Gürtel&lt;/em&gt; da Südbanhof até a R. Lerch., a vendedora de carvão, essas coisas, o máximo possível sem ser visto. &lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Há semanas Milena Jesenská implorava a Kafka, que estava no fim de sua estadia de cura num sanatório em Merano e se preparava para voltar a Praga, que tomasse o trem por Viena e a visitasse. Seria o primeiro encontro após dois meses de intensa correspondência. Como prova esse cartão postal, de 29 de junho de 1924, escrito de Viena, Kafka finalmente cedeu.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Crise de ansiedade e a sua relação com as coisas</title>
+				<link>http://localhost:1313/posts/ansiedade/</link>
+				<pubDate>Fri, 02 Dec 2016 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/ansiedade/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Muito velho. Postado aqui para arquivamento&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;crise-de-ansiedade-e-a-mente&#34;&gt;Crise de ansiedade e a mente&lt;/h3&gt;&#xA;&lt;p&gt;Durante a crise de ansiedade, nota-se primeiro um monólogo descomunal na mente. Começa com um pequeno incômodo em não conseguir se concentrar. Em seguida não se pensa em mais nada propriamente dito. O ansioso então produz um monólogo que consiste em reiteradas constatações de que nunca mais vai conseguir pensar em algo que não seja a constatação monológica da crise. O corpo não aceita, se rebela, se protege, e sai em disparada sua sua própria língua para afogar o pensamento: falta de ar, tremedeira, calafrios, tontura. Pois o corpo erradamente diagnostica a mente como a causa daquilo tudo. Começa-se então a pensar mais, a gastar energia tentando traduzir o escândalo do corpo. Nessa batalha, quaisquer referentes “concretos” que possam ter contribuído para a ansiedade - família, dinheiro, relacionamentos – desaparecem. “Motivos” fazem parte do mundo da normalidade que vai ficando para trás.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Videogames, códigos, experiência</title>
+				<link>http://localhost:1313/posts/videogames/</link>
+				<pubDate>Tue, 26 Aug 2014 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/videogames/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Criticism can talk, and all the arts are dumb.&lt;/em&gt;&#xA;– Northrop Frye&lt;/p&gt;&#xA;&lt;h1 id=&#34;1&#34;&gt;1&lt;/h1&gt;&#xA;&lt;p&gt;Alguns criadores de jogos de videogame costumam dizer que a criação parte primeiro da mecânica para só depois vir a história, o roteiro, a narrativa, o drama.&lt;/p&gt;&#xA;&lt;p&gt;Isso porque a tendência é sempre a de pensar junto da linguagem. No caso dos videogames, a linguagem de programação em que o jogo é escrito (ou inscrito).&lt;/p&gt;&#xA;&lt;p&gt;Mecânica é aquilo que produz a agencialidade. Conjuntos de códigos e procedimentos, interface de agenciamento e interatividade. Também a “matemática” – a repetição dos procedimentos a serem realizados para que se chegue ao final. Em suma, aquilo a que um jogo se reduz se descontados a história, os gráficos, o roteiro, a narrativa, o drama..&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

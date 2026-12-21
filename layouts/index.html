@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{ .Content }}
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; flex-wrap: wrap;">
+
+  <ul id="posts">
+    {{ range where .Site.RegularPages "Section" "posts" }}
+    <li>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{ with .Date }}<small>{{ .Format "2 Jan 2006" }}</small>{{ end }}
+    </li>
+    {{ end }}
+  </ul>
+
+  {{ with site.Taxonomies.tags }}
+  <div style="flex: 0 1 auto; margin-right: auto;">
+    <small>Tags:</small>
+    {{ range .ByCount }}
+      <a href="{{ .Page.RelPermalink }}" style="text-decoration: none; margin-left: 0.5em; font-size: 9pt;">{{ .Page.LinkTitle }}</a>
+    {{ end }}
+  </div>
+  {{ end }}
+
+</div>
+{{ end }}

@@ -1,17 +1,19 @@
 +++
 draft = false
 title = 'sobre mim e este site'
+date = '2026-12-19'
+tags = ["ego"]
 +++
+
+Oi,
 
 ![a internet é eu e você](/images/_shinji.png)
 
-Oi, me chamo Leonardo Petersen Lamha e nasci em 1988, em Macaé, interior do Rio de Janeiro. Sou doutor em Literatura Comparada pela Universidade Federal Fluminense, e [pesquisador](sobre#artigos-e-resenhas) nas áreas de teoria literária, literatura alemã, estudos de tradução e teoria da mídia. Estive numa estadia de pesquisa na Universidade de Viena (2023-24) e na [Universidade Livre de Berlim (2024)](https://www.temporal-communities.de/fellows/lamha/index.html). Você pode ver algumas fotos aqui. E meu [currículo Lattes aqui](http://lattes.cnpq.br/7091135650447842).
+Me chamo Leonardo Petersen Lamha e nasci em 1988, em Macaé, interior do Rio de Janeiro. Sou doutor em Literatura Comparada pela Universidade Federal Fluminense, e pesquisador nas áreas de teoria literária, literatura alemã, estudos de tradução e teoria da mídia. Estive numa estadia de pesquisa na Universidade de Viena (2023-24) e na [Universidade Livre de Berlim (2024)](https://www.temporal-communities.de/fellows/lamha/index.html). Se quiser, eis meu [currículo Lattes](http://lattes.cnpq.br/7091135650447842).
 
-Minha tese de doutorado, *Milenística: epistolaridade e tradução nas Cartas a Milena, de Franz Kafka*, contém uma [tradução direta e integral desta obra](sobre#traduções), a primeira no Brasil.
+Reviso e traduzo (en-ptbr, ptbr-en, de-ptbr) textos literários, acadêmicos, documentos técnicos e outros. Gostaria de legendar mais. Fui roteirista e desenvolvedor de projetos audiovisuais de 2012 a 2021 e publiquei críticas e resenhas sobre literatura e outras mídias. Você pode me chamar em [leonardolamha@gmail.com](mailto:leonardolamha@gmail.com) ou mandar uma DM no [twitter](http://twitter.com/lnrdlmh), [instagram](https://www.instagram.com/leonardolamha/), [bsky](https://bsky.app/profile/lamha.bsky.social).
 
-Reviso e traduzo (en-ptbr, ptbr-en, de-ptbr) textos literários, acadêmicos, documentos técnicos e outros. Gostaria de legendar mais. Fui [roteirista e desenvolvedor](sobre#audiovisual) de projetos audiovisuais de 2012 a 2021 e publiquei [críticas e resenhas](sobre#outros) sobre literatura e outras mídias. Você pode me chamar em [leonardolamha@gmail.com](mailto:leonardolamha@gmail.com) ou mandar uma DM no [twitter](http://twitter.com/lnrdlmh), [instagram](https://www.instagram.com/leonardolamha/), [bsky](https://bsky.app/profile/lamha.bsky.social).
-
-[A internet é eu e você](/archives) é aonde deixo textinhos de ocasião sobre literatura e internet, enviados e armazenados também sob a forma de [newsletter no Substack](https://leonardolamha.substack.com/). Mas, na minha opinião, este site é melhor: apenas HTML e markdown, 100% livre de scripts, cookies e outras maldições.
+[A internet é eu e você](http://leonardolamha.org) é aonde deixo textinhos de ocasião sobre literatura e internet, enviados e armazenados também sob a forma de [newsletter no Substack](https://leonardolamha.substack.com/) (que em breve vou abandonar...). Cá entre nós, este site é melhor: apenas HTML e markdown, 100% livre de scripts, cookies e outras maldições. E tem notas de margens legais.
 
 ---
 # Traduções
@@ -20,33 +22,23 @@ Franz Kafka. _Cartas a Milena_ (no prelo).
 
 - *Por enquanto, você pode conferir os pdfs da [pesquisa](https://app.uff.br/riuff/bitstream/handle/1/40945/Milenistica-VOL1-Estudo-23-10-25.pdf?sequence=2&isAllowed=y) e da [tradução](https://app.uff.br/riuff/bitstream/handle/1/40945/Milenistica-VOL2-Traducao-23-10-25.pdf?sequence=1&isAllowed=y) em formato de trabalho acadêmico.*
 
-Kenneth Burke. _Uma retórica de motivos_. Editora Machado. 2026 (no prelo)
+Kenneth Burke. _Uma retórica de motivos_. Editora Machado. 2027 (no prelo)
 
 Harold Innis. _Império e Comunicações_. Editora Machado. 2025. ([Site da editora](https://machadoeditora.com/produto/imperio-e-comunicacoes/))
 
-*Assista [aqui](https://www.youtube.com/watch?v=dktk1H5qsb4 ) uma conversa sobre a obra no YouTube.*
+- *Assista [aqui](https://www.youtube.com/watch?v=dktk1H5qsb4 ) uma conversa sobre a obra no YouTube.*
 
 ## Traduções em antologias, catálogos etc
 
 Dez artigos de Augusto de Campos, Haroldo de Campos, Décio Pignatari, dentre outros, em: Gabriel Menotti (org). _Barbarian Networks: Half a Century of Brazilian Media Arts._ Open Humanities Press: London, 2025. [PDF](https://library.oapen.org/bitstream/handle/20.500.12657/103683/Menotti-Nunez_2025_Barbarian-Currents.pdf)
 
-<center>
-[![](/images/_barbarian.png){width="40%"}](https://library.oapen.org/bitstream/handle/20.500.12657/103683/Menotti-Nunez_2025_Barbarian-Currents.pdf)
-
-*antologia de artes e mídias brasileiras em inglês*
-</center>
-
 David Teh. Cinema Itinerante: o surrealismo social de Apitchatpong Waareskhul. In: Manuela Caldas e Pedro Henrique Ferreira (org). *Fantasmas da terra*: a poética de Apichatpong Weerasethakul. Rio de Janeiro: Editora Machado, 2024. [PDF aqui](https://www.caixacultural.gov.br/Downloads/Cat%C3%A1logo%20-%20Cinema/2024_Catalogo_Fantasmas%20da%20terra.pdf).
-
-[![](/images/_apichat.png)](https://www.caixacultural.gov.br/Downloads/Cat%C3%A1logo%20-%20Cinema/2024_Catalogo_Fantasmas%20da%20terra.pdf)
 
 David Abram, "A comunidade do ar". In: _Os mil nomes de Gaia_, volume II. Editora Machado, 2023.
 
-<center>
-[![](/images/_gaia.png){width="40%"}](https://machadoeditora.com/produto/os-mil-nomes-de-gaia-do-antropoceno-a-idade-da-terra-volume-2/)
-</center>
-
 ## Traduções em revistas e periódicos acadêmicos
+
+[“Romances são pouco adequados para dias como esses”: apresentação e amostra de tradução de O homem surge no Holoceno, de Max Frisch ](https://revistas.usp.br/pg/pt_BR/article/view/265079). Pandaemonium Germanicum, n. 29, 2026.
 
 [Os medos e os desejos de Kafka: sobre a "carta do medo e do desejo" (tradução + comentário)](https://diplomatique.org.br/medos-desejos-franz-kafka/). Le Monde Diplomatique Brasil, fev 2024.
 

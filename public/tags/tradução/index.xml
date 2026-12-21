@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tradução on a internet é eu e você</title>
+		<link>http://localhost:1313/tags/tradu%C3%A7%C3%A3o/</link>
+		<description>Recent content in Tradução on a internet é eu e você</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 26 Jun 2026 18:39:26 -0300</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/tradu%C3%A7%C3%A3o/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Um Ungeziefer e suas perninhas: Kafka em japonês (tradução de Yoko Tawada)</title>
+				<link>http://localhost:1313/posts/tawada/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/posts/tawada/</guid>
+				<description>&lt;p&gt;Traduzi &lt;a href=&#34;https://www.toledo-programm.de/talks/7248/ein-ungeziefer-mit-duennen-beinchen-kafka-auf-japanisch&#34;&gt;esta fala de Yoko Tawada&lt;/a&gt;, escritora e tradutora japonesa, radicada na Alemanha. Tawada, que também traduziu &lt;em&gt;A metamorfose&lt;/em&gt; para o japonês, conta em alemão por que (não) traduzir o &lt;em&gt;inseto&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/_tawadakafka.jpg&#34; alt=&#34;Tawada&#34; style=&#34;display:block; margin:0 auto;&#34; width=&#34;200&#34;&gt;&lt;hr&gt;&#xA;&lt;p&gt;Como um bicho, há uma palavra no meio do caminho, não consigo prosseguir: “Ungeziefer”. Talvez seja um “coletivo”, para quem o destino individual das baratas ou dos ratos não conta. Em Kafka, porém, trata-se de um único Ungeziefer, desprovido de congeneridade.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Joguinhos on a internet é eu e você</title>
+		<link>http://localhost:1313/tags/joguinhos/</link>
+		<description>Recent content in Joguinhos on a internet é eu e você</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 26 Aug 2014 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/joguinhos/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Videogames, códigos, experiência</title>
+				<link>http://localhost:1313/posts/videogames/</link>
+				<pubDate>Tue, 26 Aug 2014 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/videogames/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Criticism can talk, and all the arts are dumb.&lt;/em&gt;&#xA;– Northrop Frye&lt;/p&gt;&#xA;&lt;h1 id=&#34;1&#34;&gt;1&lt;/h1&gt;&#xA;&lt;p&gt;Alguns criadores de jogos de videogame costumam dizer que a criação parte primeiro da mecânica para só depois vir a história, o roteiro, a narrativa, o drama.&lt;/p&gt;&#xA;&lt;p&gt;Isso porque a tendência é sempre a de pensar junto da linguagem. No caso dos videogames, a linguagem de programação em que o jogo é escrito (ou inscrito).&lt;/p&gt;&#xA;&lt;p&gt;Mecânica é aquilo que produz a agencialidade. Conjuntos de códigos e procedimentos, interface de agenciamento e interatividade. Também a “matemática” – a repetição dos procedimentos a serem realizados para que se chegue ao final. Em suma, aquilo a que um jogo se reduz se descontados a história, os gráficos, o roteiro, a narrativa, o drama..&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

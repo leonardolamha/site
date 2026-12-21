@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jorges e Isabela. Meu livro — a internet é eu e você</title>
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+
+<header id="banner">
+  <h2><a href="http://localhost:1313/">a internet é eu e você</a></h2>
+  <nav>
+    <ul>
+      
+      <li><a href="/sobre/">Sobre</a></li>
+      
+      <li><a href="/obras/">obras</a></li>
+      
+    </ul>
+  </nav>
+</header>
+
+<main id="content">
+  
+<header id="post-header">
+  <h1>Jorges e Isabela. Meu livro</h1>
+  
+  
+  <div style="display: inline-block;">11 November 2026</div>
+  
+
+  
+  <div style="display: inline-block; margin-left: 10px;">
+    
+      <a href="/tags/ego/" style="text-decoration: none;">Ego</a>
+    
+  </div>
+  
+</header>
+
+<div class="conteudo-wrap">
+  <div class="conteudo">
+    <img src="/images/jorges.png" alt="ele"><h2 id="faq">FAQ</h2>
+<h3 id="por-que-você-fez-isso">Por que você fez isso?</h3>
+<p>Porque sim</p>
+
+  </div>
+</div>
+
+</main>
+
+<footer id="footer">
+  leonardo petersen lamha
+</footer>
+
+<script src="/js/sidenotes.js"></script>
+<div id="fonte-ctrl">
+  <button onclick="mudarFonte(-1)">A−</button>
+  <button onclick="mudarFonte(1)">A+</button>
+</div>
+
+<script>
+(function() {
+  var tamanho = parseInt(localStorage.getItem('fonte')) || 16;
+  document.body.style.fontSize = tamanho + 'px';
+  window.mudarFonte = function(d) {
+    tamanho = Math.min(Math.max(tamanho + d, 12), 24);
+    document.body.style.fontSize = tamanho + 'px';
+    localStorage.setItem('fonte', tamanho);
+  };
+})();
+</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on a internet é eu e você</title>
-		<link>https://leonardolamha.org/tags/</link>
+		<link>http://localhost:1313/tags/</link>
 		<description>Recent content in Tags on a internet é eu e você</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,6 +10,155 @@
 		
 		
 		
-			<atom:link href="https://leonardolamha.org/tags/index.xml" rel="self" type="application/rss+xml" />
+			<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ego</title>
+				<link>http://localhost:1313/tags/ego/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/ego/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Kafka</title>
+				<link>http://localhost:1313/tags/kafka/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/kafka/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mais Uma Tag</title>
+				<link>http://localhost:1313/tags/mais-uma-tag/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/mais-uma-tag/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Outra Tag</title>
+				<link>http://localhost:1313/tags/outra-tag/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/outra-tag/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Outraaaa</title>
+				<link>http://localhost:1313/tags/outraaaa/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/outraaaa/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Tag</title>
+				<link>http://localhost:1313/tags/tag/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/tag/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teste1</title>
+				<link>http://localhost:1313/tags/teste1/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/teste1/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teste10</title>
+				<link>http://localhost:1313/tags/teste10/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/teste10/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teste2</title>
+				<link>http://localhost:1313/tags/teste2/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/teste2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teste3</title>
+				<link>http://localhost:1313/tags/teste3/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/teste3/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teste4</title>
+				<link>http://localhost:1313/tags/teste4/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/teste4/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teste5</title>
+				<link>http://localhost:1313/tags/teste5/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/teste5/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teste6</title>
+				<link>http://localhost:1313/tags/teste6/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/teste6/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teste7</title>
+				<link>http://localhost:1313/tags/teste7/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/teste7/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teste8</title>
+				<link>http://localhost:1313/tags/teste8/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/teste8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Teste9</title>
+				<link>http://localhost:1313/tags/teste9/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/teste9/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Tradução</title>
+				<link>http://localhost:1313/tags/tradu%C3%A7%C3%A3o/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/tradu%C3%A7%C3%A3o/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Viena</title>
+				<link>http://localhost:1313/tags/viena/</link>
+				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<guid>http://localhost:1313/tags/viena/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ansiedade</title>
+				<link>http://localhost:1313/tags/ansiedade/</link>
+				<pubDate>Fri, 02 Dec 2016 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/ansiedade/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Rilke</title>
+				<link>http://localhost:1313/tags/rilke/</link>
+				<pubDate>Fri, 02 Dec 2016 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/rilke/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Joguinhos</title>
+				<link>http://localhost:1313/tags/joguinhos/</link>
+				<pubDate>Tue, 26 Aug 2014 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/joguinhos/</guid>
+				<description></description>
+			</item>
 	</channel>
 </rss>

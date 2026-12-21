@@ -2,22 +2,100 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://leonardolamha.org/</loc>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/ego/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/obras/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/sobre/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/jorges/</loc>
+    <lastmod>2026-11-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-11-11T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/kafka/</loc>
     <lastmod>2026-06-26T18:39:26-03:00</lastmod>
   </url><url>
-    <loc>https://leonardolamha.org/posts/</loc>
+    <loc>http://localhost:1313/tags/mais-uma-tag/</loc>
     <lastmod>2026-06-26T18:39:26-03:00</lastmod>
   </url><url>
-    <loc>https://leonardolamha.org/posts/tawada/</loc>
+    <loc>http://localhost:1313/tags/outra-tag/</loc>
     <lastmod>2026-06-26T18:39:26-03:00</lastmod>
   </url><url>
-    <loc>https://leonardolamha.org/posts/em-viena/</loc>
+    <loc>http://localhost:1313/tags/outraaaa/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/post1/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/tag/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teste1/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teste10/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teste2/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teste3/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teste4/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teste5/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teste6/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teste7/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teste8/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/teste9/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/tradu%C3%A7%C3%A3o/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/tawada/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/viena/</loc>
+    <lastmod>2026-06-26T18:39:26-03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/em-viena/</loc>
     <lastmod>2025-12-25T18:39:26-03:00</lastmod>
   </url><url>
-    <loc>https://leonardolamha.org/categories/</loc>
+    <loc>http://localhost:1313/tags/ansiedade/</loc>
+    <lastmod>2016-12-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://leonardolamha.org/sobre/</loc>
+    <loc>http://localhost:1313/posts/ansiedade/</loc>
+    <lastmod>2016-12-02T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://leonardolamha.org/tags/</loc>
+    <loc>http://localhost:1313/tags/rilke/</loc>
+    <lastmod>2016-12-02T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/joguinhos/</loc>
+    <lastmod>2014-08-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/videogames/</loc>
+    <lastmod>2014-08-26T00:00:00+00:00</lastmod>
   </url>
 </urlset>

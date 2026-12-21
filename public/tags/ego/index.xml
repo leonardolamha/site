@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ego on a internet é eu e você</title>
+		<link>http://localhost:1313/tags/ego/</link>
+		<description>Recent content in Ego on a internet é eu e você</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/ego/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Obras</title>
+				<link>http://localhost:1313/obras/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/obras/</guid>
+				<description>&lt;p&gt;Bem&amp;hellip;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>sobre mim e este site</title>
+				<link>http://localhost:1313/sobre/</link>
+				<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/sobre/</guid>
+				<description>&lt;p&gt;Oi,&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/_shinji.png&#34; alt=&#34;a internet é eu e você&#34;&gt;&lt;p&gt;Me chamo Leonardo Petersen Lamha e nasci em 1988, em Macaé, interior do Rio de Janeiro. Sou doutor em Literatura Comparada pela Universidade Federal Fluminense, e pesquisador nas áreas de teoria literária, literatura alemã, estudos de tradução e teoria da mídia. Estive numa estadia de pesquisa na Universidade de Viena (2023-24) e na &lt;a href=&#34;https://www.temporal-communities.de/fellows/lamha/index.html&#34;&gt;Universidade Livre de Berlim (2024)&lt;/a&gt;. Se quiser, eis meu &lt;a href=&#34;http://lattes.cnpq.br/7091135650447842&#34;&gt;currículo Lattes&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Reviso e traduzo (en-ptbr, ptbr-en, de-ptbr) textos literários, acadêmicos, documentos técnicos e outros. Gostaria de legendar mais. Fui roteirista e desenvolvedor de projetos audiovisuais de 2012 a 2021 e publiquei críticas e resenhas sobre literatura e outras mídias. Você pode me chamar em &lt;a href=&#34;mailto:leonardolamha@gmail.com&#34;&gt;leonardolamha@gmail.com&lt;/a&gt; ou mandar uma DM no &lt;a href=&#34;http://twitter.com/lnrdlmh&#34;&gt;twitter&lt;/a&gt;, &lt;a href=&#34;https://www.instagram.com/leonardolamha/&#34;&gt;instagram&lt;/a&gt;, &lt;a href=&#34;https://bsky.app/profile/lamha.bsky.social&#34;&gt;bsky&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Jorges e Isabela. Meu livro</title>
+				<link>http://localhost:1313/posts/jorges/</link>
+				<pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/jorges/</guid>
+				<description>&lt;p&gt;Chegou!&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/jorges.png&#34; alt=&#34;ele&#34;&gt;&lt;h2 id=&#34;faq&#34;&gt;FAQ&lt;/h2&gt;&#xA;&lt;h3 id=&#34;por-que-você-fez-isso&#34;&gt;Por que você fez isso?&lt;/h3&gt;&#xA;&lt;p&gt;Porque sim&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

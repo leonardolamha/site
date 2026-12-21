@@ -2,6 +2,7 @@
 date = '2025-12-25T18:39:26-03:00'
 draft = false
 title = '"Atrações de Viena": no rastro de Kafka e Milena em Viena #1 -- um fotolog'
+tags = ["kafka", "viena"]
 +++
 
 > Nada melhor me ocorre: vou te esperar na quarta na frente do hotel a partir das 10h da manhã. Por favor Milena não me surpreenda se aproximando pelo lado ou por trás, também não o farei. Hoje devo ver as *atrações* de Viena: Lerchenfelderstraße, os correios, o *Gürtel* da Südbanhof até a R. Lerch., a vendedora de carvão, essas coisas, o máximo possível sem ser visto. [^1]

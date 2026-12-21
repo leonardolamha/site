@@ -2,6 +2,7 @@
 date = '2026-06-26T18:39:26-03:00'
 draft = false
 title = 'Um Ungeziefer e suas perninhas: Kafka em japonês (tradução de Yoko Tawada)'
+tags = ["kafka", "tradução"]
 +++
 
 Traduzi [esta fala de Yoko Tawada](https://www.toledo-programm.de/talks/7248/ein-ungeziefer-mit-duennen-beinchen-kafka-auf-japanisch), escritora e tradutora japonesa, radicada na Alemanha. Tawada, que também traduziu _A metamorfose_ para o japonês, conta em alemão por que (não) traduzir o _inseto_. 
