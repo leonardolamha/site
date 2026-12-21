@@ -11,7 +11,7 @@
   const wrap = document.querySelector('.conteudo-wrap');
   if (!wrap) return;
 
-  const refs = wrap.querySelectorAll('sup[id^="fnref:"]');
+  const refs = wrap.querySelectorAll('sup[id^="fnref:"], a.footnote-ref[id^="fnref"]');
   if (!refs.length) return;
 
   // Mesmo breakpoint do CSS: 780px / 16px = 48.75em
@@ -22,20 +22,20 @@
   /* --------------------------------------------------
      Processa cada footnote ref
   -------------------------------------------------- */
-  refs.forEach(function (sup) {
-    const key = sup.id.replace('fnref:', '');
-    const a   = sup.querySelector('a');
-    if (!a) return;
-    const num = a.textContent.trim();
+    refs.forEach(function (el) {
+      const key = el.id.replace(/^fnref:?/, '');
+      const a   = el.tagName === 'A' ? el : el.querySelector('a');
+      if (!a) return;
+      const num = a.textContent.trim();
 
-    const fnLi = document.getElementById('fn:' + key);
-    if (!fnLi) return;
+      const fnLi = document.getElementById('fn:' + key) || document.getElementById('fn' + key);
+      if (!fnLi) return;
 
-    // Clona o <li> e remove o link de retorno ↩
-    const clone = fnLi.cloneNode(true);
-    const back  = clone.querySelector('a.footnote-backref');
-    if (back) back.remove();
-    const txt = clone.innerHTML.trim();
+      // Clona o <li> e remove o link de retorno ↩
+      const clone = fnLi.cloneNode(true);
+      const back  = clone.querySelector('a.footnote-backref, a.footnote-back');
+      if (back) back.remove();
+      const txt = clone.innerHTML.trim();
 
     // Substitui <sup> por link fn-ref
     const link = document.createElement('a');
@@ -46,7 +46,7 @@
     link.addEventListener('click', function (e) {
       abrirNota(e, key);
     });
-    sup.replaceWith(link);
+    el.replaceWith(link);
 
     // Cria sidenote marginal
     const side = document.createElement('div');

@@ -21,9 +21,16 @@
 				<description></description>
 			</item>
 			<item>
+				<title>Acadêmico</title>
+				<link>http://localhost:1313/tags/acad%C3%AAmico/</link>
+				<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/acad%C3%AAmico/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Kafka</title>
 				<link>http://localhost:1313/tags/kafka/</link>
-				<pubDate>Fri, 26 Jun 2026 18:39:26 -0300</pubDate>
+				<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/tags/kafka/</guid>
 				<description></description>
 			</item>

@@ -37,3 +37,6 @@ theme = 'tema-leonardo'
 
 [taxonomies]
   tag = 'tags'
+
+[security.exec]
+  allow = ['pandoc']

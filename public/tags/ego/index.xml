@@ -32,7 +32,7 @@
 				<link>http://localhost:1313/posts/jorges/</link>
 				<pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/posts/jorges/</guid>
-				<description>&lt;p&gt;Chegou!&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/jorges.png&#34; alt=&#34;ele&#34;&gt;&lt;h2 id=&#34;faq&#34;&gt;FAQ&lt;/h2&gt;&#xA;&lt;h3 id=&#34;por-que-você-fez-isso&#34;&gt;Por que você fez isso?&lt;/h3&gt;&#xA;&lt;p&gt;Porque sim&lt;/p&gt;</description>
+				<description>&lt;img src=&#34;http://localhost:1313/images/jorges.png&#34; alt=&#34;ele&#34;&gt;&lt;h2 id=&#34;faq&#34;&gt;FAQ&lt;/h2&gt;&#xA;&lt;h3 id=&#34;por-que-você-fez-isso&#34;&gt;Por que você fez isso?&lt;/h3&gt;&#xA;&lt;p&gt;Porque sim&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

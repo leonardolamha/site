@@ -43,12 +43,13 @@ header#banner a {
 }
 
 header#banner a:hover {
-    text-decoration: underline blue;
+    text-decoration: dotted rgb(76, 76, 241) 2px;
+    text-decoration-line: underline;
 }
 
 header#banner h2 {
     display: inline;
-    font-size: 30px;
+    font-size: 22px;
     margin: 0 8px 0 0;
 }
 
@@ -58,7 +59,7 @@ header#banner nav {
 
 header#banner nav ul {
     list-style-type: none;
-    font-size: 1.05em;
+    font-size: 17px;
     text-transform: lowercase;
     margin: 0;
     padding: 0;
@@ -79,12 +80,13 @@ header#banner nav ul li a {
 main#content a {
     color: inherit;
     text-decoration: none;
-    border-bottom: blue 1.7px;
+    border-bottom: rgb(71, 71, 255) 1.2px;
     border-bottom-style: dotted;
 }
 
 main#content ul li::marker {
     content: "» ";
+    color: rgb(71, 71, 255);
 }
 
 
@@ -96,18 +98,18 @@ main#content h5,
 main#content h6 {
     margin-bottom: 0;
     line-height: 2;
-    
+    font-family: 'Gibson Book';
 }
+    
+
 
 main#content h1,
 main#content h2 {
     font-size: 20px;
-    font-family: 'Gibson Book'
 }
 
 main#content h3 {
     font-size: 18px;
-    
 }
 
 main#content h1 + p,
@@ -159,7 +161,8 @@ main#content ul#posts li a {
 }
 
 main#content ul#posts li a:hover {
-    color: #369aff;
+    text-decoration: dotted rgb(76, 76, 241) 2px;
+    text-decoration-line: underline;
 }
 
 main#content ul#posts li a:hover small {
@@ -170,13 +173,16 @@ main#content ul#posts li a:hover small {
 main#content header#post-header h1 {
     display: block;
     line-height: 1.15;
+    max-width: 600px;
+    font-size: 23px;
 }
 
 main#content header#post-header > div {
     display: block;
     font-size: 0.85em;
     color: #767676;
-    margin-top: 10px;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
 }
 
 main#content img {
@@ -208,7 +214,8 @@ main#content blockquote {
     margin-bottom: 10px;
     margin-left: 50px;
     padding-left: 15px;
-    color: blue;
+    color: rgb(38, 38, 250);
+    font-size: 14px;
 }
 
 main#content code,
@@ -271,10 +278,12 @@ a.fn-ref {
     font-size: 0.7em;
     vertical-align: super;
     line-height: 0;
-    color: blue;
-    text-decoration: none;
+    color: blue !important;
+    text-decoration: none !important;
     margin-left: 1px;
     cursor: pointer;
+    border-bottom: none !important;
+    border-bottom-style: none !important;
 }
 
 /* nota marginal — só aparece em telas largas */
