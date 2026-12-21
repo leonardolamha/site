@@ -3,7 +3,25 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/joguinhos/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/rilke/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/ico/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/youtube/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/ego/</loc>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
@@ -14,9 +32,6 @@
     <loc>http://localhost:1313/sobre/</loc>
     <lastmod>2026-12-19T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/acad%C3%AAmico/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
@@ -24,9 +39,6 @@
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/kafka/</loc>
-    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/jorges/</loc>
@@ -94,12 +106,6 @@
   </url><url>
     <loc>http://localhost:1313/posts/ansiedade/</loc>
     <lastmod>2016-12-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/rilke/</loc>
-    <lastmod>2016-12-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/joguinhos/</loc>
-    <lastmod>2014-08-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/videogames/</loc>
     <lastmod>2014-08-26T00:00:00+00:00</lastmod>

@@ -106,33 +106,28 @@ main#content h3,
 main#content h4,
 main#content h5,
 main#content h6 {
-    margin-bottom: 0;
-    line-height: 2;
+    margin-bottom: 5px;
+    margin-top: 25px;
+    line-height: 1;
     font-family: 'Gibson Book', sans-serif;
 }
     
 
 
-main#content h1,
+main#content h1 {
+    font-size: 1.30em;
+}
+
 main#content h2 {
-    font-size: 1.25em;
+    font-size: 1.20em;
 }
 
 main#content h3 {
     font-size: 1.125em;
 }
 
-main#content h1 + p,
-main#content h2 + p,
-main#content h3 + p,
-main#content h4 + p,
-main#content h5 + p,
-main#content h6 + p {
-    margin-top: 16px;
-}
-
 main#content p {
-    margin: 16px 0;
+    margin: 16px 0px;
 }
 
 main#content hr {
@@ -182,7 +177,7 @@ main#content ul#posts li a:hover small {
 /* cabeçalho de post */
 main#content header#post-header h1 {
     display: block;
-    line-height: 1.15;
+    line-height: 1.15 !important;
     max-width: var(--col);
     font-size: 1.44em;
 }
@@ -191,7 +186,7 @@ main#content header#post-header > div {
     display: block;
     font-size: 0.85em;
     color: #767676;
-    margin-top: 1rem;
+    margin-top: 0.1px;
     margin-bottom: 2rem;
 }
 
