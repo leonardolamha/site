@@ -1,6 +1,6 @@
 ---
 date: '2026-12-19'
-draft: false
+draft: true
 title: 'Obras'
 tags: ["ego"]
 ---

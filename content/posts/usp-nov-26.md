@@ -28,11 +28,11 @@ Para respondê-la, após um rápido contexto, vou tratar de 3 pontos:
 - Ler Milena entre as linhas de Kafka
 - Os desafios de Milena para Kafka
 
-# Contexto
+# 1
 
 Bem, há décadas é consenso que as *Cartas a Milena* não é uma mera compilação de cartas pessoas, marginália, curiosidade, como é costume entre escritores -- são isso, também --, mas são tão complexas, misteriosas e contraditórias quanto as obras literárias que deixaram Kafka famoso. São, em qualquer sentido da palavra, literatura kafkiana, e é assim que vou tratá-las.
 
-Obra central ao cânone kafkiano, as Cartas a MIlena foram publicadas primeiro em 1952, por Willy Haas. Elas se passam em 1920, com breve extensao até 1923. Elas registram a relação, principalmente epistolar (houve 3 encontros, 2 registrados), entre Franz Kafka, então com 39 anos, e a jornalista e tradutora tcheca Milena Jesenská, então 23 anos. Kafka em Praga, Milena em Viena trocaram 136 cartas. 
+Obra central ao cânone kafkiano, as Cartas a Milena foram publicadas primeiro em 1952, por Willy Haas. Elas se passam em 1920, com breve extensão até 1923. Elas registram a relação, principalmente epistolar (houve 3 encontros, 2 registrados), entre Franz Kafka, então com 39 anos, e a jornalista e tradutora tcheca Milena Jesenská, então 23 anos. Kafka em Praga, Milena em Viena trocaram 136 cartas. 
 
 No Brasil, a obra foi traduzida por Torrieri Guimarães na década de 70, a partir da edição em espanhol traduzida por Juan Rodolfo Wilcock. A edição base de Wilcock e Guimarães é a de Haas, hoje obsoleta. Essa edição, e uma outra anônima, a partir do inglês, ainda circulam comercialmente no Brasil.
 
@@ -56,7 +56,7 @@ Duas resenhas das primeiras resenhas:
 
 > Porém, um aspecto mais interessante do que esse efêmero  relacionamento [entre Kafka e Milena] é a luz que as cartas lançam sobre Kafka, o homem.”  (Hirschbach, 1954, p. 84)
 
->“o amor de Kafka era tão autocentrado que a personalidade de Milena não ganha forma” (Politzer, 1956, p. 174).
+> ...o amor de Kafka era tão autocentrado que a personalidade de Milena não ganha forma (Politzer, 1956, p. 174).
 
 Da publicação da segunda edição:
 
@@ -72,7 +72,7 @@ Sem as cartas *de* Milena, as *Cartas a Milena*, que já foram um diálogo,  gan
 
 Consequentemente, na recepção Milena Jesenská jaz encerrada na imaginação de Kafka como amante, como mãe, como musa, até como tecnologia de escrita, de reprodução e armazenamento para as palavras grande escritor Franz Kafka. O silêncio de Milena é concebido praticamente como *intenção autoral* de Kafka. 
 
-# Nas cartas
+# 2
 
 Essa é a recepção. Porém, prestamos atenção no texto, somos surpreendidos: é que o silêncio e/ou a ausência de Milena é ele próprio um dos grandes temas das *Cartas a Milena*. 
 
@@ -86,7 +86,7 @@ Mas quero destacar o seguinte: para os leitores das *Cartas a Milena*, a experi�
 
 Em outra carta, por exemplo:
 
-> É bom ter recebido suas cartas e ter que respondê-las com o cérebro insone. Não tenho nada a escrever, só vagueio entre as linhas, sob a luz dos seus olhos, na respiraçõo da sua boca [@kafkaCartasMilena2025, p. 33]
+> É bom ter recebido suas cartas e ter que respondê-las com o cérebro insone. Não tenho nada a escrever, só vagueio entre as linhas, sob a luz dos seus olhos, na respiração da sua boca [@kafkaCartasMilena2025, p. 33]
 
 Notem bem: Kafka está diante de uma carta de Milena. Entre as linhas escritas por ela, encontra a luz dos olhos de Milena, a respiração da boca de Milena. Como em muitas outras cartas, trata-se aqui da invocação epistolar da presença: entre uma palavra e outra, Kafka sente a presença física de Milena *na carta de Milena*. 
 
@@ -98,9 +98,7 @@ Por mais que leitores e pesquisadores queiram se identificar, desmascarar, psica
 
 Quero dizer que a ausência das cartas de milena não só é gritante, mas é um aspecto constitutivo dessa obra. Para fazer justiça às *Cartas a Milena*, é preciso apontar esse "entre cartas" e afirmar o óbvio: havia algo ali e não há mais. Isso que está ausente, que não está visível, move o texto que restou. Há, de fato, uma presença da ausência.
 
-# Traduzir
-
-## 2
+# 3
 
 A ausência das cartas de Milena não significa o silêncio de Milena. Ecos sobraram, ruínas. Parte das cartas de Milena foram preservadas em citações e alusões nas cartas de Kafka. 
 
@@ -116,21 +114,19 @@ Quando ela atende o pedido, Kafka responde:
 
 Para Kafka, no tcheco Milena surge inteira. A partir daí, as cartas de Kafka registram diversas citações de Milena em sua língua original. 
 
-# Milena como tradutora
+# 4
 
 Vendo entre as linhas, uma das coisas enxergamos é Milena Jesenská como tradutora.
 
 Jesenská, 24 anos, de família tradicional tcheca e crista, grande leitora e jornalista,  havia sido mandado para Viena pelo Pai, Jan Jesensky, após um escândalo: em 1918 havia casado com um judeu de língua alemã de Praga, Ernst Pollak. vivia em Viena, endividada e pobre, aguentando as diversas escapadas amorosas do marido. 
 
-- IMG KMEN
-
-Por causa da situação financeira precária é que Milena começa a traduzir literatura de língua alemã e a atuar como jornalista....escrevue mais de 400 artigos.  A relação com Kafka começa com um pedido de Milena para traduzir o Foguista, do alemão para o tcheco. As Cartas a Milena começam como relação entre autor e tradutora.
+Por causa da situação financeira precária é que Milena começa a traduzir literatura de língua alemã e a atuar como jornalista....escreve mais de 400 artigos.  A relação com Kafka começa com um pedido de Milena para traduzir o Foguista, do alemão para o tcheco. As Cartas a Milena começam como relação entre autor e tradutora.
 
 Sobre o trabalho tradutório de Milena, Kafka foi só elogios. 
 
 > a como que evidente verdade da tradução é sempre espantosa quando me desfaço desse “evidente”, praticamente nenhum equívoco ou mal-entendido – se houvesse, nem seriam nada demais –, ao contrário, somente compreensão, uma forte e resoluta compreensão. Só não sei se os tchecos vão recriminá-la pela fidelidade, que é o que mais prezo na tradução [...] [@kafkaCartasMilena2025, p. 24]
 
-Diz Kafka quando recebe a traducao do foguista. Para Ottla, Kafka escreve!
+Diz Kafka quando recebe a tradução do foguista. Para Ottla, Kafka escreve!
 
 > Kauf mir bitte bei Borovy auf der Kleinseite 20 Exemplare des »Kmen«
 Nr. 6. [@kafkaBriefeOttlaUnd1974, p. 87]
@@ -153,7 +149,7 @@ Diante das traduções de Milena, Kafka brinca com a noção de "fidelidade" em 
 
 Ou seja, as frases são intermináveis para que Milena nunca as pare de traduzir. A pesquisadora Michelle Woods, que analisou as traduções tchecas de Milena, comenta da "sintaxe brincalhona" de Kafka, do erotismo e das alusões órficas, catábasicas, dessa passagem. Mas eu queria destacar aqui como Kafka concebe a tradução como uma caverna, como se sob as palavras, através da qual autor e tradutora andam juntos, para escapar, mas este orfeu não condena Eurídice ao inferno; não, ambos desaparecem juntos na tradução.
 
-# O desafio de Milena
+# 5
 
 Que Kafka se sentisse maior, mais forte, profundamente compreendido -- porque Milena compreendia seus textos, que, para ele, eram ele --, e, por sua vez, que também Milena se sentisse profundamente compreendida, acolhida, admirada por Kafka -- que admirava a obra de Milena -- em suma, que os dois se amassem idealmente, não significa que o amor e a compreensão textual, literária e tradutória  gerasse uma vida a dois -- esse é o anseio prático no horizonte das cartas a milena --
 
@@ -171,15 +167,13 @@ Sobre esse medo, escreve Milena numa carta a Brod após o primeiro hiato da rela
 
 > O medo não tem a ver comigo, mas com tudo que vive despudoradamente, tem a ver, por exemplo, com a carne. A carne é exposta demais, ele não suporta vê-la. Foi isso que tentei extinguir quando estivemos juntos. [...] Mas há em mim uma ânsia indomável, uma ânsia vertiginosa por uma vida completamente diferente da que eu levo e da que com certeza vou levar, por uma vida com um filho, por uma vida mais perto da terra [e não nas alturas de Kafka] E isso venceu tudo dentro de mim, venceu o amor, o amor pela fuga, o encantamento e venceu de novo o amor. [...] Acredito que todos nós, o mundo inteiro e todas as pessoas estão doentes e ele é o único saudável e o único são e o único que sente corretamente e o único ser humano puro. Sei que ele não se protege contra a vida, mas só contra essa forma de vida. Se eu tivesse conseguido ir com ele, ele poderia ter vivido feliz comigo. [Jesenská a Brod, in @kafkaCartasMilena2025, p. 231]
   
-
 Essa carta de Milena a Brod, se lida em sua inteireza, reflete o desespero diante do afastamento de Kafka.
 
 - Interessante é o que ela diz não só sobre Milena, nem sobre Kafka, mas sobre a relação, sobre a literatura e sobre as Cartas a Milena: não conseguia alcançar as alturas idealizadas por Kafka, não conseguiria salvá-lo  
 
 (- Trata-se de uma carta a Max Brod, uma das 8 que sobreviveram, e que costuma ser publicada como apêndice. O que fiz foi retirá-las do apêndice e inseri-las na cronologia das *Cartas a Milena*, para perturbar o monologuismo de Kafka.)
 
-
-# 3
+# 6
 
 A relação se interrompe em novembro de 1920, por ordem de Kafka. Em 1923, Milena Jesenská publica uma crônica, traduzida como "O diabo no lar", em que ela faz uma crítica à felicidade conjugal: 
 
@@ -190,8 +184,6 @@ Esse é só um trecho dessa linda crônica a respeito dos ideais de amor e casam
 Na crônica, Milena contrasta a felicidade ao amor. Milena apela para uma espécie de pragmatismo em que o respeito à mundanidade da vida exceda todo idealismo.  
 
 Já Kafka cobre o texto de elogios: "admirável", "obra de uma pessoa inconcebivelmente corajosa", cujo "fulgor relampejante do pensamento nos acerta em cheio".
-
-- carta 132
 
 Mas não só isso. Nas reivindicações pragmáticas de Milena, Kafka vê "um casamento entre o judaísmo e um anjo cristão", um casamento que gera o filho, o "diabo" que vem perturbar a felicidade conjugal. Esse embate conjugal é apresentado como uma pequena peça de teatro cujo diálogo se constitui das palavras de Milena no artigo. No diálogo, o anjo tenta trazer o judaísmo para as alturas, e o judaísmo tenta afundar o anjo na terra. Kafka conclui que, "por mais terrenas que sejam essas exigências, não são terrenas o bastante" [@kafkaCartasMilena2025, p. 241].
 

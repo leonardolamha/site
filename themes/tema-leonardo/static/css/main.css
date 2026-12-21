@@ -11,7 +11,7 @@ html {
 
 body {
     font-size: 17px;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Bell MT', Times, serif;
     color: black;
     max-width: 960px;       /* centraliza tudo */
     margin: 0 auto;
@@ -20,6 +20,12 @@ body {
     overflow-wrap: break-word;
 }
 
+@font-face {
+    font-family: 'Gibson Book';
+    src: url('/fonts/gibson_book.otf') format('opentype');
+    font-display: block;
+    size-adjust: 106%; /* ajuste entre 100% e 110% até igualar ao tamanho que você espera */
+}
 
 /* ==============================================
    HEADER
@@ -84,7 +90,11 @@ main#content a {
     border-bottom-style: dotted;
 }
 
-main#content ul li::marker {
+main#content ul {
+    list-style: none;
+}
+
+main#content ul li::before {
     content: "» ";
     color: rgb(71, 71, 255);
 }
@@ -98,7 +108,7 @@ main#content h5,
 main#content h6 {
     margin-bottom: 0;
     line-height: 2;
-    font-family: 'Gibson Book';
+    font-family: 'Gibson Book', sans-serif;
 }
     
 
@@ -173,7 +183,7 @@ main#content ul#posts li a:hover small {
 main#content header#post-header h1 {
     display: block;
     line-height: 1.15;
-    max-width: 600px;
+    max-width: var(--col);
     font-size: 1.44em;
 }
 
@@ -258,8 +268,8 @@ footer#footer {
    SIDENOTES
    ============================================== */
 :root {
-    --col:    580px;   /* largura da coluna de texto  */
-    --gap:     100px;   /* espaço texto → nota         */
+    --col:    480px;   /* largura da coluna de texto  */
+    --gap:    50px;   /* espaço texto → nota         */
     --nota-w: 200px;   /* largura da nota marginal    */
 }
 

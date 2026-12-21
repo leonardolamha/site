@@ -19,10 +19,6 @@ theme = 'tema-leonardo'
     url = "/sobre/"
     weight = 10
 
-[[menus.main]]
-  name = "obras"
-  url = "/obras/"
-  weight = 20
 
 [markup.goldmark.renderHooks.image]
   useEmbedded = 'always'
