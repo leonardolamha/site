@@ -61,11 +61,11 @@
     if (refEl) {
       const para = refEl.closest('p, li, blockquote');
       if (para) {
-        inl = document.createElement('div');
+        inl = document.createElement('span');
         inl.className = 'nota-inline';
         inl.id        = 'inline-' + key;
         inl.innerHTML = '<span class="fn-num">' + num + '.</span> ' + txt;
-        para.after(inl);
+        refEl.after(inl);
       }
     }
 
