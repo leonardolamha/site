@@ -215,7 +215,7 @@ main#content blockquote {
     margin-left: 50px;
     padding-left: 15px;
     color: rgb(38, 38, 250);
-    font-size: 14px;
+    font-size: 0.9em;
 }
 
 main#content code,
@@ -362,5 +362,23 @@ div.footnotes {
         height: 36px;
         font-size: 13px;
         cursor: pointer;
+    }
+}
+
+@media (max-width: 48.75em) {
+    /* empilha posts e tags no celular */
+    main#content > div {
+        flex-direction: column !important;
+        gap: 1rem !important;
+    }
+
+    /* faz a lista de posts acompanhar o botão de fonte */
+    main#content ul#posts {
+        font-size: 1em;
+    }
+
+    /* faz as tags acompanharem e sobrescreve o 9pt inline */
+    main#content ul#posts + div a {
+        font-size: 0.7em !important;
     }
 }
