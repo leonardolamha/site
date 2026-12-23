@@ -1,7 +1,7 @@
 ---
 title: "Paranoia in the Digital Night of Rio de Janeiro: João Pedro Faro’s 'Hard Time Lover' (Amante Difícil)"
 date: 2026-12-21
-draft: false 
+draft: true 
 tags: ["cinema", "pynchon", "paranoia", "mídia"]
 markup: pandoc
 ---
@@ -56,25 +56,25 @@ Not by accident *Hard-time Lover*'s Miguel, in his way into digital grainy night
 
 > If there is something comforting — religious, if you want — about paranoia, there is still also anti-paranoia, where nothing is connected to anything, a condition not many of us can bear for long. [@pynchonGravitysRainbow2006, 441]
 
-Paranoia as aesthetic procedure seeks connections in things and places that usually bear no relation. Thus, in its relationship to old media and as paranoid fiction, *Hard Time Lover* bear, surprisingly, structural similarities with the 2017 novel by Brazilian author Vinicius Portella, *Os procedimentos de Arrigo Andrada*, published independently. Although virtually unknown, this short novel is perhaps the only Brazilian media that somehow tries to consciously bring US paranoia tradition to Brazilian 2000's online culture aesthetics. In it, the young Administration student Arrigo tries to
+In its relationship to old media and as paranoid fiction, *Hard Time Lover* bear, surprisingly, structural similarities with the 2017 novel by Brazilian author Vinicius Portella, *Os procedimentos de Arrigo Andrada*, published independently. Although virtually unknown (IMO his best work though), this short novel is perhaps the only Brazilian media that somehow tries to consciously bring US paranoia tradition to Brazilian 2000's online culture aesthetics. In the novel, the young Administration student Arrigo tries to
 
 > Develop what he calls "procedures" in order to "optimize" his presence in the world. Lists, graphics, annotations, handbooks, in general, techniques imported from usual media -- television news, downloaded movies, video-games, Brazilian public bureaucracy. [@lamhaViniciusPortellaCastro2020, 1]
 
-Just as Miguel follows occult symbols chalked on Rio’s asphalted streets, Arrigo, a young administration student also suffering from distraction amidst a digitalized world, finds his own weird symbols across the “recent” city of Brasília: QR Codes. Eventually Arrigo is able to decipher them, acquiring the power to control e gigantic Manguapari, the mythical sloth from the (dying) Brazilian bioma of the Cerrado, and uses it in a kaiju fight against a monster made of concrete and steel, that is, the original construction materials of Brasília. Even though Arrigo ends up winning, he’s left with the empty feeling one feels after many hours playing videogames, an emptiness and boredom from a vertiginous return to reality.
+Just as Miguel follows occult symbols chalked on Rio’s asphalted streets, Arrigo, also suffering from distraction amidst a digitalized world, finds his own weird symbols across the “recent” city of Brasília: QR Codes. Eventually Arrigo is able to decipher them, acquiring the power to control e gigantic Manguapari, the mythical sloth from the (dying) Brazilian bioma of the Cerrado, and uses it in a kaiju fight against a monster made of concrete and steel, that is, the original construction materials of Brasília. Even though Arrigo ends up winning, he’s left with the empty feeling one feels after many hours playing videogames, an emptiness and boredom from a vertiginous and sudden return to reality.
 
-As for Miguel's inscriptions, [@galdinoNemTodoBranco2026] tells us: they are the signature from the 72 demons summoned by King Salomon during the construction of the Temple of Jerusalem. It's source is the book known as *Lesser Key of Salomon*, a magic handbook comprising of smaller books and compiled out of medieval and Enlightenment manuscripts. 
+Should we take QR Codes and occult symbolism spread around the city seriously? As for Miguel's inscriptions, [@galdinoNemTodoBranco2026] tells us: they are the signature from the 72 demons summoned by King Salomon during the construction of the Temple of Jerusalem. 
 
-About occultist symbols, Fernando Pessoa writes: 
+On occultist symbols, the proto-pynchonian Fernando Pessoa: 
 
 > Nothing is easier than interpret anything symbolically; it's easier even than interpret prophecies. [...] We ask thus: what criteria do we have to determine, among many possible symbols, which are in fact applicable, the true ones? [^1]
 
-Galdino asks: who can afford innocent love in Rio? But Miguel is not paying attention. 
+How to counter counter-paranoia?
 
-I think the occult in the movie is a "deliberate anachronism", as Jorges Luis Borges would have it, an out-of-placeness and strangeness, as though the occult symbols were inscribed upon the city somehow as a direct consequence of Miguel's situation. The viewer has the historic knowledge and therefore is not as innocent as to make the cursed city the stage of one's own drama, as if responding to our personal plights. One knows one's sheltered place. At the same time, Miguel doesn't. He's not paying attention. In ignorance, one weird night suffices to bring infernal sigils over the city. And because we don't know any details of Miguel's motivations, we have to interpret them, just as Miguel *doesn't*.
+I feel the occult in *Hard Time Lover* is a Borgesian "deliberate anachronism", an out-of-placeness and strangeness, inscribed upon the city somehow as a direct consequence of Miguel's situation. The viewer has the historic knowledge and therefore is not as innocent as to make the cursed city the stage of one's own drama, as if it were responding to our personal plights. One knows one's sheltered place. At the same time, Miguel doesn't. He's not paying attention. In ignorance, one weird night suffices to bring infernal sigils over the city. And because we don't know any details of Miguel's motivations, we have to interpret them, just as Miguel *doesn't*.
 
-Miguel's difficult situation *as* plot trigger wasn't given enough attention by reviewers and critics. We should remember the vomit on the bathroom floor, the state of the house. The movie avoids giving more details. Would it be too far off to claim that, while Miguel wondered around, his lover was sinking?  The substance of his lack of attention doesn't surface because, well, he's not paying attention. In such a state, everything is an enigma and as such depends on the viewer's hermeneutic disposition -- a word which, of course, comes from the Greek god Hermes, god of extracting messages through *hermeneusis*. 
+Would it be too far off to claim that, while Miguel wondered around, his lover was sinking? That his journay into the occult was a roundabout way of returning home and pay attention?
 
-In his Jesus trilogy, J.M. Coetzee creates a fictional purgatory-world where the death of a son has the same impact on this created world that the death of Jesus must have had on the real world: a personal void made global. Similarly, here it’s as if Miguel himself inscribed on a cursed city the occult symbols as a product of and exit from his distraction and ignorance.
+In his Jesus trilogy, J.M. Coetzee creates a fictional purgatory-world where the death of a son has the same impact on this created world that the death of Jesus must have had on the real world. A personal void made global. Similarly, here it’s as if Miguel himself inscribed on a cursed city the occult symbols of his own distraction and ignorance as a kind of no-return point. If the symbols point to themselves...
 
 
 # References
