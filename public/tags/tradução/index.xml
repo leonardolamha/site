@@ -20,5 +20,12 @@
 				<guid>http://localhost:1313/posts/tawada/</guid>
 				<description>&lt;p&gt;Traduzi &lt;a href=&#34;https://www.toledo-programm.de/talks/7248/ein-ungeziefer-mit-duennen-beinchen-kafka-auf-japanisch&#34;&gt;esta fala de Yoko Tawada&lt;/a&gt;, escritora e tradutora japonesa, radicada na Alemanha. Tawada, que também traduziu &lt;em&gt;A metamorfose&lt;/em&gt; para o japonês, conta em alemão por que (não) traduzir o &lt;em&gt;inseto&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/_tawadakafka.jpg&#34; alt=&#34;Tawada&#34; style=&#34;display:block; margin:0 auto;&#34; width=&#34;200&#34;&gt;&lt;hr&gt;&#xA;&lt;p&gt;Como um bicho, há uma palavra no meio do caminho, não consigo prosseguir: “Ungeziefer”. Talvez seja um “coletivo”, para quem o destino individual das baratas ou dos ratos não conta. Em Kafka, porém, trata-se de um único Ungeziefer, desprovido de congeneridade.&lt;/p&gt;</description>
 			</item>
+			<item>
+				<title>O último esporro de Beatriz: Dante, Brod, Kafka</title>
+				<link>http://localhost:1313/posts/dante/</link>
+				<pubDate>Thu, 11 Dec 2025 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/dante/</guid>
+				<description>&lt;h1 id=&#34;1-dante&#34;&gt;1. Dante&lt;/h1&gt;&#xA;&lt;p&gt;No canto 30 do Purgatório, Beatriz recebe Dante com um esporro:&lt;/p&gt;&#xA;&lt;div class=&#34;poema&#34;&gt;&lt;p&gt;Como o almirante que, da popa à proa,&lt;br&gt;Corre, por ver a gente mourejando&lt;br&gt;Nas naus por perto, e à voz a acoroçoa,&lt;/p&gt;&lt;p&gt;Vi, à esquerda do carro se inclinando&lt;br&gt;-- quando escutei meu nome pronunciado&lt;br&gt;(que só por isto aqui vou mencionando) --&lt;/p&gt;&lt;p&gt;Que a bela dama o rosto seu coroado&lt;br&gt;Pela nuvem de flores, de repente,&lt;br&gt;A mim volvia, lá desde o outro lado.&lt;/p&gt;&lt;p&gt;Embora o véu que lhe descia à frente,&lt;br&gt;Cingido pelo ramo de Minerva,&lt;br&gt;Não a mostrasse mui distintamente,&lt;/p&gt;&lt;p&gt;Ela seguiu, como quem ralha e observa,&lt;br&gt;E que se de algo aborrecido diz,&lt;br&gt;O mais penoso para o fim reserva:&lt;/p&gt;&lt;p&gt;“Olha-me bem! Eu sou, eu sou Beatriz.&lt;br&gt;Julgas-te digno de ascender ao Monte:&lt;br&gt;Não vês que o ser humano é, aqui, feliz?&lt;/p&gt;&lt;p&gt;(...)&lt;/p&gt;&lt;p&gt;Assim a mãe ao filho repreendido&lt;br&gt;Parece dura, dando-lhe a provar&lt;br&gt;O acre saber do zelo incompreendido.&lt;/p&gt;&lt;/div&gt;</description>
+			</item>
 	</channel>
 </rss>

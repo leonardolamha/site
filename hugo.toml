@@ -23,6 +23,7 @@ theme = 'tema-leonardo'
 [markup.goldmark.renderHooks.image]
   useEmbedded = 'always'
 
+
 [module]
   [[module.mounts]]
     source = 'assets'
@@ -36,3 +37,9 @@ theme = 'tema-leonardo'
 
 [security.exec]
   allow = ['pandoc']
+
+[security]
+  enableInlineShortcodes = true
+
+[markup.goldmark.renderer]
+  unsafe = true

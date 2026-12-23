@@ -248,6 +248,14 @@ main#content pre code {
     padding: 0;
 }
 
+main#content .poema {
+    margin: 1.5em 0 1.5em 5em; /* espaçamento externo e indentação do bloco */
+}
+
+main#content .poema p {
+    margin: 0 0 1em 0; /* espaço entre estrofes */
+}
+
 /* ==============================================
    FOOTER
    ============================================== */

@@ -1,0 +1,9 @@
+{{- $inner := .Inner | strings.TrimSpace -}}
+{{- $inner = replaceRE "\r\n" "\n" $inner -}}
+<div class="poema">
+  {{- range split $inner "\n\n" -}}
+    {{- $estrofe := . | strings.TrimSpace -}}
+    {{- $versos := split $estrofe "\n" -}}
+    <p>{{ delimit $versos "<br>" | safeHTML }}</p>
+  {{- end -}}
+</div>

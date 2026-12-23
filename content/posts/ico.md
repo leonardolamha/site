@@ -1,6 +1,6 @@
 ---
 title: "Vídeo | O amor em Ico. Aperte R1 para amar"
-draft: true
+draft: false
 date: 2026-12-21
 tags: ["joguinhos", "youtube", "rilke"]
 ---
